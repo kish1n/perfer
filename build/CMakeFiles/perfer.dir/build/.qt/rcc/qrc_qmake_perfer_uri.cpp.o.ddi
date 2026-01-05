@@ -1,0 +1,9 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles/perfer.dir/build/.qt/rcc/qrc_qmake_perfer_uri.cpp.o"
+    }
+  ],
+  "version": 1
+}

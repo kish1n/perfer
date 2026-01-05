@@ -1,0 +1,74 @@
+[
+{
+  "directory": "/home/axe/Code/perfer/build",
+  "command": "/usr/sbin/clang++ -g -std=gnu++23 -Wno-reserved-module-identifier @CMakeFiles/__cmake_cxx23.dir/usr/include/c++/15/bits/std.cc.o.modmap -o CMakeFiles/__cmake_cxx23.dir/usr/include/c++/15/bits/std.cc.o -c /usr/include/c++/15/bits/std.cc",
+  "file": "/usr/include/c++/15/bits/std.cc",
+  "output": "CMakeFiles/__cmake_cxx23.dir/usr/include/c++/15/bits/std.cc.o"
+},
+{
+  "directory": "/home/axe/Code/perfer/build",
+  "command": "/usr/sbin/clang++ -g -std=gnu++23 -Wno-reserved-module-identifier @CMakeFiles/__cmake_cxx23.dir/usr/include/c++/15/bits/std.compat.cc.o.modmap -o CMakeFiles/__cmake_cxx23.dir/usr/include/c++/15/bits/std.compat.cc.o -c /usr/include/c++/15/bits/std.compat.cc",
+  "file": "/usr/include/c++/15/bits/std.compat.cc",
+  "output": "CMakeFiles/__cmake_cxx23.dir/usr/include/c++/15/bits/std.compat.cc.o"
+},
+{
+  "directory": "/home/axe/Code/perfer/build",
+  "command": "/usr/sbin/clang++ -g -std=gnu++26 -Wno-reserved-module-identifier @CMakeFiles/__cmake_cxx26.dir/usr/include/c++/15/bits/std.cc.o.modmap -o CMakeFiles/__cmake_cxx26.dir/usr/include/c++/15/bits/std.cc.o -c /usr/include/c++/15/bits/std.cc",
+  "file": "/usr/include/c++/15/bits/std.cc",
+  "output": "CMakeFiles/__cmake_cxx26.dir/usr/include/c++/15/bits/std.cc.o"
+},
+{
+  "directory": "/home/axe/Code/perfer/build",
+  "command": "/usr/sbin/clang++ -g -std=gnu++26 -Wno-reserved-module-identifier @CMakeFiles/__cmake_cxx26.dir/usr/include/c++/15/bits/std.compat.cc.o.modmap -o CMakeFiles/__cmake_cxx26.dir/usr/include/c++/15/bits/std.compat.cc.o -c /usr/include/c++/15/bits/std.compat.cc",
+  "file": "/usr/include/c++/15/bits/std.compat.cc",
+  "output": "CMakeFiles/__cmake_cxx26.dir/usr/include/c++/15/bits/std.compat.cc.o"
+},
+{
+  "directory": "/home/axe/Code/perfer/build",
+  "command": "/usr/sbin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -I/home/axe/Code/perfer -isystem /usr/include/qt6/QtQml -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtQmlIntegration -isystem /usr/include/qt6/QtNetwork -isystem /home/axe/Code/perfer/build/perfer_autogen/include -isystem /usr/include/qt6/QtGui -g -std=gnu++23 -o CMakeFiles/perfer.dir/perfer_autogen/mocs_compilation.cpp.o -c /home/axe/Code/perfer/build/perfer_autogen/mocs_compilation.cpp",
+  "file": "/home/axe/Code/perfer/build/perfer_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/perfer.dir/perfer_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/axe/Code/perfer/build",
+  "command": "/usr/sbin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -I/home/axe/Code/perfer -isystem /usr/include/qt6/QtQml -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtQmlIntegration -isystem /usr/include/qt6/QtNetwork -isystem /home/axe/Code/perfer/build/perfer_autogen/include -isystem /usr/include/qt6/QtGui -g -std=gnu++23 @CMakeFiles/perfer.dir/src/main.cpp.o.modmap -o CMakeFiles/perfer.dir/src/main.cpp.o -c /home/axe/Code/perfer/src/main.cpp",
+  "file": "/home/axe/Code/perfer/src/main.cpp",
+  "output": "CMakeFiles/perfer.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/axe/Code/perfer/build",
+  "command": "/usr/sbin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -I/home/axe/Code/perfer -isystem /usr/include/qt6/QtQml -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtQmlIntegration -isystem /usr/include/qt6/QtNetwork -isystem /home/axe/Code/perfer/build/perfer_autogen/include -isystem /usr/include/qt6/QtGui -g -std=gnu++23 @CMakeFiles/perfer.dir/perfer_qmltyperegistrations.cpp.o.modmap -o CMakeFiles/perfer.dir/perfer_qmltyperegistrations.cpp.o -c /home/axe/Code/perfer/build/perfer_qmltyperegistrations.cpp",
+  "file": "/home/axe/Code/perfer/build/perfer_qmltyperegistrations.cpp",
+  "output": "CMakeFiles/perfer.dir/perfer_qmltyperegistrations.cpp.o"
+},
+{
+  "directory": "/home/axe/Code/perfer/build",
+  "command": "/usr/sbin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -I/home/axe/Code/perfer -isystem /usr/include/qt6/QtQml -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtQmlIntegration -isystem /usr/include/qt6/QtNetwork -isystem /home/axe/Code/perfer/build/perfer_autogen/include -isystem /usr/include/qt6/QtGui -g -std=gnu++23 @CMakeFiles/perfer.dir/build/.qt/rcc/qrc_qmake_perfer_uri.cpp.o.modmap -o CMakeFiles/perfer.dir/build/.qt/rcc/qrc_qmake_perfer_uri.cpp.o -c /home/axe/Code/perfer/build/.qt/rcc/qrc_qmake_perfer_uri.cpp",
+  "file": "/home/axe/Code/perfer/build/.qt/rcc/qrc_qmake_perfer_uri.cpp",
+  "output": "CMakeFiles/perfer.dir/build/.qt/rcc/qrc_qmake_perfer_uri.cpp.o"
+},
+{
+  "directory": "/home/axe/Code/perfer/build",
+  "command": "/usr/sbin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -I/home/axe/Code/perfer -isystem /usr/include/qt6/QtQml -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtQmlIntegration -isystem /usr/include/qt6/QtNetwork -isystem /home/axe/Code/perfer/build/perfer_autogen/include -isystem /usr/include/qt6/QtGui -g -std=gnu++23 @CMakeFiles/perfer.dir/build/.rcc/qmlcache/perfer_qmlcache_loader.cpp.o.modmap -o CMakeFiles/perfer.dir/build/.rcc/qmlcache/perfer_qmlcache_loader.cpp.o -c /home/axe/Code/perfer/build/.rcc/qmlcache/perfer_qmlcache_loader.cpp",
+  "file": "/home/axe/Code/perfer/build/.rcc/qmlcache/perfer_qmlcache_loader.cpp",
+  "output": "CMakeFiles/perfer.dir/build/.rcc/qmlcache/perfer_qmlcache_loader.cpp.o"
+},
+{
+  "directory": "/home/axe/Code/perfer/build",
+  "command": "/usr/sbin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -I/home/axe/Code/perfer -isystem /usr/include/qt6/QtQml -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtQmlIntegration -isystem /usr/include/qt6/QtNetwork -isystem /home/axe/Code/perfer/build/perfer_autogen/include -isystem /usr/include/qt6/QtGui -g -std=gnu++23 @CMakeFiles/perfer.dir/build/.rcc/qmlcache/perfer_src/Main_qml.cpp.o.modmap -o CMakeFiles/perfer.dir/build/.rcc/qmlcache/perfer_src/Main_qml.cpp.o -c /home/axe/Code/perfer/build/.rcc/qmlcache/perfer_src/Main_qml.cpp",
+  "file": "/home/axe/Code/perfer/build/.rcc/qmlcache/perfer_src/Main_qml.cpp",
+  "output": "CMakeFiles/perfer.dir/build/.rcc/qmlcache/perfer_src/Main_qml.cpp.o"
+},
+{
+  "directory": "/home/axe/Code/perfer/build",
+  "command": "/usr/sbin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -I/home/axe/Code/perfer -isystem /usr/include/qt6/QtQml -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtQmlIntegration -isystem /usr/include/qt6/QtNetwork -isystem /home/axe/Code/perfer/build/perfer_autogen/include -isystem /usr/include/qt6/QtGui -g -std=gnu++23 @CMakeFiles/perfer.dir/build/.qt/rcc/qrc_perfer_raw_qml_0.cpp.o.modmap -o CMakeFiles/perfer.dir/build/.qt/rcc/qrc_perfer_raw_qml_0.cpp.o -c /home/axe/Code/perfer/build/.qt/rcc/qrc_perfer_raw_qml_0.cpp",
+  "file": "/home/axe/Code/perfer/build/.qt/rcc/qrc_perfer_raw_qml_0.cpp",
+  "output": "CMakeFiles/perfer.dir/build/.qt/rcc/qrc_perfer_raw_qml_0.cpp.o"
+},
+{
+  "directory": "/home/axe/Code/perfer/build",
+  "command": "/usr/sbin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -I/home/axe/Code/perfer -isystem /usr/include/qt6/QtQml -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtQmlIntegration -isystem /usr/include/qt6/QtNetwork -isystem /home/axe/Code/perfer/build/perfer_autogen/include -isystem /usr/include/qt6/QtGui -g -std=gnu++23 @CMakeFiles/perfer.dir/build/.qt/rcc/qrc_perfer_raw_qml_0_extra_qmldirs.cpp.o.modmap -o CMakeFiles/perfer.dir/build/.qt/rcc/qrc_perfer_raw_qml_0_extra_qmldirs.cpp.o -c /home/axe/Code/perfer/build/.qt/rcc/qrc_perfer_raw_qml_0_extra_qmldirs.cpp",
+  "file": "/home/axe/Code/perfer/build/.qt/rcc/qrc_perfer_raw_qml_0_extra_qmldirs.cpp",
+  "output": "CMakeFiles/perfer.dir/build/.qt/rcc/qrc_perfer_raw_qml_0_extra_qmldirs.cpp.o"
+}
+]

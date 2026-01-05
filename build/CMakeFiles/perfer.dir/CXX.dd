@@ -1,0 +1,15 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/perfer.dir/src/main.cpp.o: dyndep
+
+build CMakeFiles/perfer.dir/perfer_qmltyperegistrations.cpp.o: dyndep
+
+build CMakeFiles/perfer.dir/build/.qt/rcc/qrc_qmake_perfer_uri.cpp.o: dyndep
+
+build CMakeFiles/perfer.dir/build/.rcc/qmlcache/perfer_qmlcache_loader.cpp.o: dyndep
+
+build CMakeFiles/perfer.dir/build/.rcc/qmlcache/perfer_src/Main_qml.cpp.o: dyndep
+
+build CMakeFiles/perfer.dir/build/.qt/rcc/qrc_perfer_raw_qml_0.cpp.o: dyndep
+
+build CMakeFiles/perfer.dir/build/.qt/rcc/qrc_perfer_raw_qml_0_extra_qmldirs.cpp.o: dyndep
+

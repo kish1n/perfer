@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/perfer_uri/">
+    <file alias="src/Main.qml">/home/axe/Code/perfer/src/Main.qml</file>
+  </qresource>
+</RCC>
+

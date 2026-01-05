@@ -1,0 +1,9 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles/perfer.dir/build/.rcc/qmlcache/perfer_src/Main_qml.cpp.o"
+    }
+  ],
+  "version": 1
+}

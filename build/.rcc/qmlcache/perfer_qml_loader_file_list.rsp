@@ -1,0 +1,7 @@
+--resource
+/home/axe/Code/perfer/build/.qt/rcc/qmake_perfer_uri.qrc
+--resource
+/home/axe/Code/perfer/build/.qt/rcc/perfer_raw_qml_0.qrc
+--resource
+/home/axe/Code/perfer/build/.qt/rcc/perfer_raw_qml_0_extra_qmldirs.qrc
+/qt/qml/perfer_uri/src/Main.qml

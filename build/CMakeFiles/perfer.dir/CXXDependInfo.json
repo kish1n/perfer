@@ -1,0 +1,71 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "Clang",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "/home/axe/Code/perfer/build",
+	"dir-cur-src" : "/home/axe/Code/perfer",
+	"dir-top-bld" : "/home/axe/Code/perfer/build",
+	"dir-top-src" : "/home/axe/Code/perfer",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"/home/axe/Code/perfer",
+		"/usr/include/qt6/QtQml",
+		"/usr/include/qt6",
+		"/usr/include/qt6/QtCore",
+		"/usr/lib64/qt6/mkspecs/linux-g++",
+		"/usr/include/qt6/QtQmlIntegration",
+		"/usr/include/qt6/QtNetwork",
+		"perfer_autogen/include",
+		"/usr/include/qt6/QtGui"
+	],
+	"language" : "CXX",
+	"linked-target-dirs" : 
+	[
+		"/home/axe/Code/perfer/build/CMakeFiles/__cmake_cxx23.dir"
+	],
+	"module-dir" : "/home/axe/Code/perfer/build/CMakeFiles/perfer.dir",
+	"sources" : 
+	{
+		"CMakeFiles/perfer.dir/build/.qt/rcc/qrc_perfer_raw_qml_0.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/axe/Code/perfer/build/.qt/rcc/qrc_perfer_raw_qml_0.cpp"
+		},
+		"CMakeFiles/perfer.dir/build/.qt/rcc/qrc_perfer_raw_qml_0_extra_qmldirs.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/axe/Code/perfer/build/.qt/rcc/qrc_perfer_raw_qml_0_extra_qmldirs.cpp"
+		},
+		"CMakeFiles/perfer.dir/build/.qt/rcc/qrc_qmake_perfer_uri.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/axe/Code/perfer/build/.qt/rcc/qrc_qmake_perfer_uri.cpp"
+		},
+		"CMakeFiles/perfer.dir/build/.rcc/qmlcache/perfer_qmlcache_loader.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/axe/Code/perfer/build/.rcc/qmlcache/perfer_qmlcache_loader.cpp"
+		},
+		"CMakeFiles/perfer.dir/build/.rcc/qmlcache/perfer_src/Main_qml.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/axe/Code/perfer/build/.rcc/qmlcache/perfer_src/Main_qml.cpp"
+		},
+		"CMakeFiles/perfer.dir/perfer_qmltyperegistrations.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/axe/Code/perfer/build/perfer_qmltyperegistrations.cpp"
+		},
+		"CMakeFiles/perfer.dir/src/main.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/axe/Code/perfer/src/main.cpp"
+		}
+	}
+}

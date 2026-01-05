@@ -1,0 +1,9 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles/perfer.dir/perfer_qmltyperegistrations.cpp.o"
+    }
+  ],
+  "version": 1
+}

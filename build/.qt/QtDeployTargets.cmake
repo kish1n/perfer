@@ -1,0 +1,6 @@
+set(__QT_DEPLOY_TARGET___cmake_cxx23_FILE /home/axe/Code/perfer/build/lib__cmake_cxx23.a)
+set(__QT_DEPLOY_TARGET___cmake_cxx23_TYPE STATIC_LIBRARY)
+set(__QT_DEPLOY_TARGET___cmake_cxx26_FILE /home/axe/Code/perfer/build/lib__cmake_cxx26.a)
+set(__QT_DEPLOY_TARGET___cmake_cxx26_TYPE STATIC_LIBRARY)
+set(__QT_DEPLOY_TARGET_perfer_FILE /home/axe/Code/perfer/build/perfer)
+set(__QT_DEPLOY_TARGET_perfer_TYPE EXECUTABLE)

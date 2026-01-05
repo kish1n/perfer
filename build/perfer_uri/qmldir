@@ -1,0 +1,5 @@
+module perfer_uri
+typeinfo perfer.qmltypes
+prefer :/qt/qml/perfer_uri/
+Main 0.0 src/Main.qml
+
